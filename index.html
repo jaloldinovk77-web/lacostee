@@ -1,0 +1,264 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lacoste premium fashion collection">
+  <title>LACOSTE — Premium Fashion Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="announcement">
+    FREE DELIVERY ON ORDERS OVER $100
+  </div>
+
+  <header class="header">
+    <div class="nav-container">
+      <button class="menu-toggle" id="menuToggle">☰</button>
+
+      <a href="#home" class="logo">
+        <span class="croc"></span> LACOSTE
+      </a>
+
+      <nav class="navbar" id="navbar">
+        <a href="#home">Bosh sahifa</a>
+        <a href="#collection">Kolleksiya</a>
+        <a href="#about">Brend haqida</a>
+        <a href="#contact">Aloqa</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" title="Tun/Kun">☾</button>
+        <button id="accountOpen" class="icon-btn" title="Account">♙</button>
+        <button id="cartOpen" class="icon-btn cart-icon" title="Savatcha">
+          ♧ <span id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO CAROUSEL -->
+    <section class="hero" id="home">
+      <div class="hero-slide active">
+        <div class="hero-content">
+          <span class="eyebrow">LACOSTE COLLECTION 2026</span>
+          <h1>Elegance is<br><em>an attitude.</em></h1>
+          <p>Har bir detalda nafislik. Har bir uslubda o‘ziga xoslik.</p>
+          <a href="#collection" class="primary-btn">Kolleksiyani ko‘rish ↗</a>
+        </div>
+        <div class="hero-image hero-one"></div>
+      </div>
+
+      <div class="hero-slide">
+        <div class="hero-content">
+          <span class="eyebrow">THE ORIGINAL POLO</span>
+          <h1>Timeless<br><em>by nature.</em></h1>
+          <p>1933-yildan beri davom etayotgan afsonaviy uslub.</p>
+          <a href="#collection" class="primary-btn">Xarid qilish ↗</a>
+        </div>
+        <div class="hero-image hero-two"></div>
+      </div>
+
+      <div class="hero-slide">
+        <div class="hero-content">
+          <span class="eyebrow">NEW SEASON</span>
+          <h1>Discover<br><em>your style.</em></h1>
+          <p>Yangi mavsum. Yangi imkoniyatlar. Yangi Lacoste.</p>
+          <a href="#collection" class="primary-btn">Batafsil ↗</a>
+        </div>
+        <div class="hero-image hero-three"></div>
+      </div>
+
+      <button class="slider-arrow prev" id="prevSlide">‹</button>
+      <button class="slider-arrow next" id="nextSlide">›</button>
+      <div class="slider-dots" id="sliderDots"></div>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section class="categories section" id="collection">
+      <div class="section-heading">
+        <span class="eyebrow">EXPLORE LACOSTE</span>
+        <h2>Our Collections</h2>
+        <p>O‘zingizga mos uslubni tanlang.</p>
+      </div>
+
+      <div class="category-grid">
+        <a href="#products" class="category-card">
+          <div class="category-img cat-one"></div>
+          <div class="category-info">
+            <h3>POLO SHIRTS</h3>
+            <span>Explore collection ↗</span>
+          </div>
+        </a>
+
+        <a href="#products" class="category-card">
+          <div class="category-img cat-two"></div>
+          <div class="category-info">
+            <h3>FOOTWEAR</h3>
+            <span>Explore collection ↗</span>
+          </div>
+        </a>
+
+        <a href="#products" class="category-card">
+          <div class="category-img cat-three"></div>
+          <div class="category-info">
+            <h3>ACCESSORIES</h3>
+            <span>Explore collection ↗</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section class="products section" id="products">
+      <div class="section-heading">
+        <span class="eyebrow">SELECTED FOR YOU</span>
+        <h2>Featured Products</h2>
+        <p>Lacoste kolleksiyasining mashhur mahsulotlari.</p>
+      </div>
+
+      <div class="product-toolbar">
+        <div class="filters">
+          <button class="filter-btn active" data-filter="all">Barchasi</button>
+          <button class="filter-btn" data-filter="polo">Polo</button>
+          <button class="filter-btn" data-filter="shoes">Oyoq kiyim</button>
+          <button class="filter-btn" data-filter="accessories">Aksessuar</button>
+        </div>
+        <input type="search" id="searchInput" placeholder="Mahsulot qidirish...">
+      </div>
+
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about section" id="about">
+      <div class="about-image"></div>
+      <div class="about-content">
+        <span class="eyebrow">SINCE 1933</span>
+        <h2>Born from sport.<br><em>Made for life.</em></h2>
+        <p>
+          Lacoste — sport merosi, erkinlik va zamonaviy nafislikni
+          birlashtirgan fransuz moda brendi. René Lacoste tomonidan
+          yaratilgan brend o‘zining timsoh ramzi bilan dunyoga mashhur.
+        </p>
+        <a href="https://www.lacoste.com/" target="_blank" class="text-link">
+          Rasmiy Lacoste sayti ↗
+        </a>
+      </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter">
+      <span class="eyebrow">STAY IN TOUCH</span>
+      <h2>Join the Lacoste world.</h2>
+      <p>Yangiliklar va kolleksiyalar haqida birinchilardan xabardor bo‘ling.</p>
+      <form id="newsletterForm">
+        <input type="email" placeholder="Email manzilingiz" required>
+        <button type="submit">Obuna bo‘lish ↗</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer id="contact">
+    <div class="footer-main">
+      <div>
+        <a href="#home" class="logo footer-logo">LACOSTE</a>
+        <p>Elegance is an attitude.</p>
+      </div>
+      <div>
+        <h4>SHOP</h4>
+        <a href="#products">Polo shirts</a>
+        <a href="#products">Footwear</a>
+        <a href="#products">Accessories</a>
+      </div>
+      <div>
+        <h4>INFORMATION</h4>
+        <a href="#about">About Lacoste</a>
+        <a href="#contact">Contact</a>
+        <a href="https://www.lacoste.com/" target="_blank">Official website</a>
+      </div>
+      <div>
+        <h4>CONTACT</h4>
+        <p>Online fashion store</p>
+        <p>Uzbekistan</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 LACOSTE DEMO STORE. Independent demonstration project.</p>
+      <p>Elegance is an attitude.</p>
+    </div>
+  </footer>
+
+  <!-- REGISTER MODAL -->
+  <div class="modal" id="accountModal">
+    <div class="modal-box">
+      <button class="modal-close" data-close="accountModal">×</button>
+      <span class="eyebrow">WELCOME TO LACOSTE</span>
+      <h2>Hisob yaratish</h2>
+      <p>Ma'lumotlaringizni kiriting.</p>
+
+      <form id="registerForm">
+        <label>Ismingiz</label>
+        <input type="text" id="regName" placeholder="Ismingiz" required>
+        <label>Email</label>
+        <input type="email" id="regEmail" placeholder="Email" required>
+        <label>Parol</label>
+        <input type="password" id="regPassword" placeholder="Kamida 6 ta belgi" minlength="6" required>
+        <button type="submit" class="primary-btn full-btn">Ro‘yxatdan o‘tish</button>
+      </form>
+      <p id="registerMessage" class="form-message"></p>
+    </div>
+  </div>
+
+  <!-- CART MODAL -->
+  <div class="modal" id="cartModal">
+    <div class="modal-box cart-box">
+      <button class="modal-close" data-close="cartModal">×</button>
+      <span class="eyebrow">YOUR SELECTION</span>
+      <h2>Savatchangiz</h2>
+      <div id="cartItems"></div>
+      <div class="cart-total">
+        <span>Jami:</span>
+        <strong id="cartTotal">$0</strong>
+      </div>
+      <button id="checkoutOpen" class="primary-btn full-btn">Buyurtma berish ↗</button>
+    </div>
+  </div>
+
+  <!-- CHECKOUT MODAL -->
+  <div class="modal" id="checkoutModal">
+    <div class="modal-box">
+      <button class="modal-close" data-close="checkoutModal">×</button>
+      <span class="eyebrow">COMPLETE YOUR ORDER</span>
+      <h2>Buyurtma berish</h2>
+
+      <form id="checkoutForm">
+        <label>Ism va familiya</label>
+        <input type="text" id="orderName" required placeholder="Ismingiz">
+        <label>Telefon raqam</label>
+        <input type="tel" id="orderPhone" required placeholder="+998 90 123 45 67">
+        <label>Yetkazib berish manzili</label>
+        <textarea id="orderAddress" required placeholder="Manzilingiz"></textarea>
+        <label>To‘lov turi</label>
+        <select id="paymentMethod">
+          <option value="Naqd">Naqd pul</option>
+          <option value="Karta">Bank kartasi</option>
+        </select>
+        <button type="submit" class="primary-btn full-btn">Buyurtmani tasdiqlash</button>
+      </form>
+      <p id="orderMessage" class="form-message"></p>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
